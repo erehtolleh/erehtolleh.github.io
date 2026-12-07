@@ -54,7 +54,7 @@
 <main>
 
 <h1>Trieu AR Glasses privacy policy</h1>
-<p class="meta">Last updated 19 November 2026, for version 0.39.2 of the Android app.</p>
+<p class="meta">Last updated 6 December 2026, for version 0.40.0 of the Android app.</p>
 
 <p>Trieu AR Glasses is a phone app that works with Everysight Maverick glasses. It translates what
 you see and hear, helps you find your way, and shows things like the time and your steps on the
@@ -220,9 +220,12 @@ phone's internet address when it is contacted. Each has its own privacy policy.<
   <li><strong>Wikipedia</strong> (<code>*.wikipedia.org</code>: the Wikipedia in your phone's language, and
       <code>en.wikipedia.org</code>) and the <strong>OpenStreetMap search servers</strong>
       (<code>overpass-api.de</code>, <code>overpass.openstreetmap.fr</code>, <code>overpass.kumi.systems</code>):
-      where you are, to find what is around you.</li>
+      where you are, to find what is around you. When you search for a place ("Yo, find sushi", or the Find a
+      place box) and have no Yelp key, the words you searched for go to the OpenStreetMap search servers too.</li>
   <li><strong>Nominatim</strong> (<code>nominatim.openstreetmap.org</code>): your position rounded to about a
-      kilometre, to know which country you are in.</li>
+      kilometre, to know which country you are in. When you search for a place ("Yo, find sushi", or the Find a
+      place box) and have no Yelp key, it also gets the words you searched for and a box about three kilometres
+      each way around you, its corners rounded to about a hundred metres.</li>
   <li><strong>Valhalla</strong> (<code>valhalla1.openstreetmap.de</code>): where you are and where you are walking to,
       for directions.</li>
   <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>): your position rounded to about a kilometre,
@@ -230,7 +233,8 @@ phone's internet address when it is contacted. Each has its own privacy policy.<
   <li><strong>US National Weather Service</strong> (<code>api.weather.gov</code>): where you are, for weather
       warnings, only in the United States.</li>
   <li><strong>Yelp</strong> (<code>api.yelp.com</code>) and <strong>Tripadvisor</strong> (<code>terra.tripadvisor.com</code>):
-      where you are, for ratings of places nearby, only if you add a key for them.</li>
+      where you are, for ratings of places nearby, only if you add a key for them. With a Yelp key, a search
+      for a place sends Yelp the words you searched for as well.</li>
   <li><strong>Your travel group</strong>, only if you turn on <strong>Share my position</strong>: your name, position
       (with the time it was taken; one older than ten minutes is not sent) and day plan go every two minutes through a relay (<code>ntfy.sh</code>, or one you set up). They are
       encrypted with a key made from your group's code, so the relay cannot read them.</li>

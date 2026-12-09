@@ -1,6 +1,8 @@
 <!doctype html>
 <!--
-  The privacy policy of Trieu AR Glasses, the page the Play Store links to.
+  The privacy policy of Trieu AR Glasses, the page the Play Store links to, and the App Store when
+  there is an iPhone app to list. One page for both: what the iPhone app does differently is under
+  "On an iPhone", and a feature that changes what iOS reads, keeps or sends changes that section.
   Keep it current: every feature that reads, keeps or sends something new changes this page, and
   PrivacyPolicyTest fails when the app starts talking to a host or asks for a permission this page
   does not name. Published at https://erehtolleh.github.io/privacy/ from the public repository
@@ -54,7 +56,8 @@
 <main>
 
 <h1>Trieu AR Glasses privacy policy</h1>
-<p class="meta">Last updated 6 December 2026, for version 0.40.0 of the Android app.</p>
+<p class="meta">Last updated 8 December 2026, for version 0.42.0 of the Android app. The iPhone app is not
+available yet; <a href="#iphone">On an iPhone</a> is its policy.</p>
 
 <p>Trieu AR Glasses is a phone app that works with Everysight Maverick glasses. It translates what
 you see and hear, helps you find your way, and shows things like the time and your steps on the
@@ -72,9 +75,11 @@ glasses. This page says what the app reads, what it keeps, what it sends, and to
   <li>Some features send things to outside services: your position to map, weather and review services;
       your question, and a picture if you asked about one, to the AI assistant you chose. Each is listed below.</li>
   <li>Health data is read only, kept only in memory, and never sent anywhere.</li>
-  <li>Messages and calls shown on the glasses are read off the phone's notifications as they arrive, kept only
+  <li>Messages and calls shown on the glasses (Android only) are read off the phone's notifications as they arrive, kept only
       in memory for a short while, and never sent anywhere. The app does not ask to read or send SMS, to read
       your call log, or to make or manage calls.</li>
+  <li>The iPhone app works the same way, with Apple's own recognition and translation on the phone.
+      What differs is under <a href="#iphone">On an iPhone</a>.</li>
 </ul>
 </div>
 
@@ -137,6 +142,9 @@ your data, email <a href="mailto:jtplanet@gmail.com">jtplanet@gmail.com</a>.</p>
       microphone hears, are read and translated on the phone, said aloud and forgotten. To notice the film
       pausing it compares each camera picture, as a coarse grid of brightness, with the one before, on the
       phone; the grid is forgotten too. Nothing is kept or sent.</li>
+  <li><strong>Hand gestures.</strong> Off until you turn on <strong>Hand gestures</strong> in Settings. Then
+      pictures from the glasses' camera are looked at on the phone for the shape of your hand, with a model
+      that is part of the app, and forgotten. Nothing is kept or sent.</li>
   <li><strong>Phone camera.</strong> When you open Phone camera, the phone's own camera shows its view on
       the phone and, if you leave that switched on, as small pictures on your glasses over Bluetooth. A photo
       you take ("Yo, take photo", or the Shoot button) is saved in the phone's gallery, in
@@ -286,13 +294,100 @@ The app never posts, sends or books anything without you tapping it in that app.
 and services, if you use them, are covered by
 <a href="https://www.everysight.com/policies/privacy-policy">Everysight's privacy policy</a>.</p>
 
+<h2 id="iphone">On an iPhone</h2>
+<p>The iPhone app is not available yet; this section is its policy from the day it is. It does what the
+Android app does, and the services listed above get the same things from it, except where this section says
+otherwise. Where the rest of this page says "Android" or names an Android permission, the iPhone's
+counterpart is here.</p>
+
+<h3>What is different</h3>
+<ul>
+  <li><strong>Speech, text and translation are Apple's, on the iPhone.</strong> Speech is recognised by the
+      iPhone's own speech recognition, which the app only ever asks to work on the phone: in a language the
+      iPhone cannot recognise by itself the app does not listen at all, rather than let the sound go to Apple.
+      Text in a picture is read by Apple's Vision, and translation is done by Apple's Translation, which
+      needs iOS 18 or later. The language files for these are fetched and kept by iOS itself, from Apple.
+      The app downloads nothing from <code>alphacephei.com</code> and does not use Google's ML Kit, so those
+      two lines under Downloads do not apply. What iOS itself reports to Apple is covered by Apple's
+      policy and your iPhone's Analytics settings.</li>
+  <li><strong>No messages or calls on the glasses.</strong> iOS does not let an app see another app's
+      notifications. Those two features, the notification access they need and everything this page says
+      about them are not in the iPhone app.</li>
+  <li><strong>What the app keeps</strong> is in the app's own storage on the iPhone and, as on Android, is
+      left out of backups, in iCloud and on a computer alike. Your keys and your travel-group code are kept
+      in the iPhone's Keychain, on that iPhone only: they are not carried to another phone. iOS keeps
+      Keychain entries when an app is deleted, so to be sure they are gone, clear those fields in Settings
+      before you delete the app. If the app is ever installed again, it removes what an earlier install left
+      before it does anything else.</li>
+  <li><strong>Photos.</strong> A photo you take on the Phone camera page, and a picture or clip you export
+      from Saved items, goes into your Photos library. The app asks only to add to the library and cannot
+      see what is in it.</li>
+  <li><strong>Sending a picture.</strong> The iPhone's own message sheet opens with the picture and the
+      person filled in, or the share sheet when the phone cannot send messages, for you to send yourself.</li>
+  <li><strong>Timers and market bells</strong> are notifications the iPhone shows at their time. Nothing
+      is sent anywhere to set them.</li>
+  <li><strong>With the phone in your pocket,</strong> iOS keeps the app going for the Bluetooth link to the
+      glasses and, while you have asked the app to keep running, for your position, and shows its own
+      location indicator while it does. The app asks for your location only "While Using the App", never
+      "Always".</li>
+  <li><strong>Maps.</strong> A place opens in Apple Maps, which is given the place's name and position, and
+      then works under Apple's policy.</li>
+</ul>
+
+<h3>Health data on an iPhone</h3>
+<p>Everything under <a href="#health">Health data</a> holds, with Apple Health where it says Health Connect.
+Health data is off until you turn on <strong>Use health data</strong>, and then Apple Health asks you which
+kinds the app may read: steps, heart rate, resting heart rate, and active and resting energy. The app only
+reads. It writes nothing to Apple Health, keeps each reading only in memory, sends it to no one, does not use
+it for advertising or profiling, and stores none of it in iCloud or anywhere else.</p>
+<ul>
+  <li>iOS does not tell an app whether you allowed it to read. A kind you refused looks to the app like a
+      kind with nothing in it, and its card stays empty.</li>
+  <li>Nothing is read while the iPhone is locked, and there is no reading in the background.</li>
+  <li>Take it back at any time in the Health app, under your profile's list of apps, or by turning
+      <strong>Use health data</strong> off.</li>
+</ul>
+<p>The app's use of Apple Health data follows
+<a href="https://developer.apple.com/app-store/review/guidelines/#health-and-health-research">Apple's rules for health data</a>.</p>
+
+<h3>What the iPhone asks you to allow</h3>
+<div class="table-wrap">
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td>Bluetooth (<code>NSBluetoothAlwaysUsageDescription</code>, <code>NSBluetoothPeripheralUsageDescription</code>)</td>
+      <td>To find and connect to your glasses.</td></tr>
+  <tr><td>Location, while using the app (<code>NSLocationWhenInUseUsageDescription</code>)</td>
+      <td>To find places, directions and weather around you, to know which country you are in, and to
+      share your position with your travel group if you turn that on.</td></tr>
+  <tr><td>Speech Recognition (<code>NSSpeechRecognitionUsageDescription</code>)</td>
+      <td>To turn what the glasses' microphone hears into text, on the iPhone. The app does not ask for
+      the iPhone's own microphone.</td></tr>
+  <tr><td>Camera (<code>NSCameraUsageDescription</code>)</td>
+      <td>Only when you open Phone camera. Nothing from it is sent.</td></tr>
+  <tr><td>Contacts (<code>NSContactsUsageDescription</code>)</td>
+      <td>Only when you say "send this to Anna": the name is looked up on the phone. Contacts are not kept
+      or sent.</td></tr>
+  <tr><td>Photos, add only (<code>NSPhotoLibraryAddUsageDescription</code>)</td>
+      <td>To save the Phone camera's photos, and what you export from Saved items, to your library.</td></tr>
+  <tr><td>Health (<code>NSHealthShareUsageDescription</code>)</td>
+      <td>Only if you turn on health data. Reading only.</td></tr>
+  <tr><td>Notifications</td>
+      <td>For the phone's ring when a timer is done, and the market bells.</td></tr>
+  <tr><td>Running in the background (<code>bluetooth-central</code>, <code>location</code>)</td>
+      <td>To keep the glasses working, and your position up to date, with the phone in your pocket.</td></tr>
+</table>
+</div>
+<p>Each of these can be turned off in the iPhone's Settings, on the app's own page or under Privacy &amp;
+Security. The features that need it stop, and the rest keep working.</p>
+
 <h2>Children</h2>
 <p>The app is not meant for children under 13 and does not knowingly collect anything from them.</p>
 
 <h2>Your choices</h2>
 <ul>
   <li>Turn off location, contacts, health data or any other permission in Android's settings or in Health
-      Connect; the features that need it stop, and the rest keep working.</li>
+      Connect (on an iPhone, in its Settings or the Health app); the features that need it stop, and the rest
+      keep working.</li>
   <li>Leave out a key, and the service it is for is never contacted.</li>
   <li>Delete pictures, clips and the diary under <strong>Saved items</strong>, or everything by uninstalling the app.</li>
   <li>Because the maker holds none of your data, there is nothing to ask us to delete. For data a service

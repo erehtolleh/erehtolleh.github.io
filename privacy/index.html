@@ -56,7 +56,7 @@
 <main>
 
 <h1>Trieu AR Glasses privacy policy</h1>
-<p class="meta">Last updated 8 December 2026, for version 0.42.0 of the Android app. The iPhone app is not
+<p class="meta">Last updated 27 December 2026, for version 0.49.3 of the Android app. The iPhone app is not
 available yet; <a href="#iphone">On an iPhone</a> is its policy.</p>
 
 <p>Trieu AR Glasses is a phone app that works with Everysight Maverick glasses. It translates what
@@ -97,9 +97,29 @@ your data, email <a href="mailto:jtplanet@gmail.com">jtplanet@gmail.com</a>.</p>
       being read or heard. Security mode records video and sound continuously until you turn it off,
       so it can record other people: please follow the local rules on recording.</li>
   <li><strong>The diary and the places log.</strong> A line with the time and place for each picture,
-      translation, place and plan of the day.</li>
+      translation, place and plan of the day, and for each stop on your itinerary when you arrived and when you
+      left. They are kept until you delete them, a day at a time on the Diary page. Clearing the itinerary does not
+      delete them. A place only looked up on Yelp leaves the places log after a day.
+      <br>To tell when you are at a stop, the app reads your position every one to four minutes while the glasses are
+      connected and a stop on today's itinerary is still to do or not yet left. The positions are compared on the
+      phone and not kept or sent. <strong>Check stops off by themselves</strong> in Settings turns this off.
+      <br>Questions about the diary are answered on the phone. Only if you turn on <strong>Let the assistant read the
+      diary</strong> (off until then), a question the phone cannot answer is sent to the AI assistant you chose, with the
+      places you were at, their times, your notes on them, and the signs, places, favorites, plans, weather, picture names and
+      reviews noted there. What people said, who you wrote to, health readings and the pictures themselves are not
+      sent.</li>
   <li><strong>Settings, the API keys you paste in, your home base and your travel-group code.</strong></li>
   <li><strong>Downloaded maps and places</strong> for a city you chose to keep offline.</li>
+  <li><strong>Your itinerary.</strong> The places you want to go, with their days, times and notes, and when you got to
+      each, are kept in the app's own storage until you clear them. A file you open or share for it (a PDF, a
+      document, a spreadsheet, a map or calendar file) is read on the phone, scanned pages too, and the file is not
+      kept. To find a stop on the map its name goes to Nominatim (see below). A shortened Google Maps
+      link you paste is opened at Google (<code>maps.app.goo.gl</code>) to learn the address behind it. The text of
+      a plan goes to the AI assistant you chose only when you tap <strong>Read it with</strong> its name; the page says so first and
+      leaves out, unless you untick that, the lines that look private (names, booking and phone numbers). It can miss some.</li>
+  <li><strong>Markers.</strong> To hang names in the direction of your stops, companions and parked car, the app reads your
+      position, the glasses' motion sensors and, while a name is in view, where your eyes point. None of it is kept or sent for this.
+      Only if you ask for landmarks or places to eat to be marked is your position sent to look them up, as for Nearby (see below).</li>
   <li><strong>Timers.</strong> A timer you set ("Yo, noodles three minutes") is kept in the phone's memory with
       the way your head pointed when you set it, read from the glasses' motion sensors, so its card shows
       only when you look there again. A line in the diary says when it rang. The direction is not kept on
@@ -145,6 +165,9 @@ your data, email <a href="mailto:jtplanet@gmail.com">jtplanet@gmail.com</a>.</p>
   <li><strong>Hand gestures.</strong> Off until you turn on <strong>Hand gestures</strong> in Settings. Then
       pictures from the glasses' camera are looked at on the phone for the shape of your hand, with a model
       that is part of the app, and forgotten. Nothing is kept or sent.</li>
+  <li><strong>Subway guide.</strong> While it guides you inside a station or on a train, the glasses' camera looks at the signs, and the
+      phone reads the station codes, names and exits off them. The pictures are not kept and not sent. The city's subway network is kept on the
+      phone until you download another.</li>
   <li><strong>Phone camera.</strong> When you open Phone camera, the phone's own camera shows its view on
       the phone and, if you leave that switched on, as small pictures on your glasses over Bluetooth. A photo
       you take ("Yo, take photo", or the Shoot button) is saved in the phone's gallery, in
@@ -171,6 +194,9 @@ cloud backups and phone-to-phone transfers on purpose, because it includes your 
   <tr><td>Contacts (<code>READ_CONTACTS</code>)</td>
       <td>Only when you say "send this to Anna": the name is looked up on the phone and your messaging app
       opens on that person. Contacts are not kept or sent.</td></tr>
+  <tr><td>Calendar (<code>READ_CALENDAR</code>)</td>
+      <td>Only when you turn on <strong>Show today's calendar events</strong> on the Itinerary page: today's events are shown
+      there beside your stops. They are read each time, not kept, and not sent.</td></tr>
   <tr><td>Camera (<code>CAMERA</code>)</td>
       <td>Only when you open Phone camera, to use the phone as a remote camera: its view shows on the phone
       and the glasses, and the photos you take go to the phone's gallery. Nothing from it is sent.</td></tr>
@@ -226,14 +252,20 @@ phone's internet address when it is contacted. Each has its own privacy policy.<
 <h3>Your position</h3>
 <ul>
   <li><strong>Wikipedia</strong> (<code>*.wikipedia.org</code>: the Wikipedia in your phone's language, and
-      <code>en.wikipedia.org</code>) and the <strong>OpenStreetMap search servers</strong>
+      <code>en.wikipedia.org</code>), its picture servers (<code>upload.wikimedia.org</code>,
+      <code>thumb.wikimedia.org</code>: when you open a sight's card, the picture of its article is fetched, so they
+      see which article it is) and the <strong>OpenStreetMap search servers</strong>
       (<code>overpass-api.de</code>, <code>overpass.openstreetmap.fr</code>, <code>overpass.kumi.systems</code>):
       where you are, to find what is around you. When you search for a place ("Yo, find sushi", or the Find a
-      place box) and have no Yelp key, the words you searched for go to the OpenStreetMap search servers too.</li>
+      place box) and have no Yelp key, the words you searched for go to the OpenStreetMap search servers too.
+      When a city's subway network is downloaded, with your trip or when you ask for the way by subway somewhere else, they get the middle of
+      that city or where you are; where you are going is not sent.</li>
   <li><strong>Nominatim</strong> (<code>nominatim.openstreetmap.org</code>): your position rounded to about a
       kilometre, to know which country you are in. When you search for a place ("Yo, find sushi", or the Find a
       place box) and have no Yelp key, it also gets the words you searched for and a box about three kilometres
-      each way around you, its corners rounded to about a hundred metres.</li>
+      each way around you, its corners rounded to about a hundred metres. When you put a stop on your itinerary, it gets
+      the stop's name, any address with it, and a box of the size of a city around your trip's town (or around you, without
+      a trip), rounded to about ten kilometres.</li>
   <li><strong>Valhalla</strong> (<code>valhalla1.openstreetmap.de</code>): where you are and where you are walking to,
       for directions.</li>
   <li><strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>): your position rounded to about a kilometre,
@@ -252,8 +284,12 @@ phone's internet address when it is contacted. Each has its own privacy policy.<
 <p>Questions the app cannot answer by itself go to the assistant you chose, using the key you pasted in:
 <strong>Anthropic Claude</strong> (<code>api.anthropic.com</code>), <strong>Google Gemini</strong>
 (<code>generativelanguage.googleapis.com</code>) or <strong>OpenAI ChatGPT</strong> (<code>api.openai.com</code>).
-The assistant gets the text of your question. For "what am I looking at" it also gets a picture from the
-glasses' camera, and for questions about what is near you, your position. A question about a menu or a dish
+The assistant gets the text of your question. Words that are not one of the app's own phrases go to it too, so it can pick
+the feature you mean; with them go, when there are any, your last three questions and answers of the past five minutes and, when
+your words point at it ("is it open"), the place shown on the glasses (its name, distance and opening hours; never a companion, a booking number or a name you saved). For seven seconds after an answer, a question or an order
+heard without the wake word counts as a follow-up and goes the same way; a switch turns that off. With <strong>On this phone
+only</strong> or <strong>Phrases only</strong> set under Who understands you, nothing at all goes to an online assistant. For "what am I looking at", "describe this" and other
+questions about what is in view it also gets a picture from the glasses' camera, and for questions about what is near you, your position. A question about a menu or a dish
 also carries your allergy list, when you have typed one and left its switch on. "How much do I tip" is answered from the app itself;
 only in a country the app has no card for does it go to the assistant, with your position. If you turn on
 <strong>Identify what I look at by itself</strong> (off unless you turn it on), a picture goes to the assistant each
@@ -276,7 +312,8 @@ word, and how to avoid it.</p>
   <li><strong>Stocks</strong>: the symbols you follow, to <strong>Finnhub</strong> (<code>finnhub.io</code>), only if you add a key.</li>
   <li><strong>Currency</strong>: the two currencies you are converting between, to <strong>Frankfurter</strong>
       (<code>api.frankfurter.dev</code>).</li>
-  <li><strong>Downloads</strong>: speech models from <code>alphacephei.com</code>, and translation and text-recognition
+  <li><strong>Downloads</strong>: speech models from <code>alphacephei.com</code>, the optional small language model, only when
+      you tap Get, from <code>huggingface.co</code> (it runs on the phone and sends nothing), and translation and text-recognition
       models from Google through ML Kit. Google's ML Kit runs on the phone; Google says it may collect
       anonymous diagnostic and usage information about the library itself, not the text or pictures it reads.</li>
 </ul>
@@ -367,6 +404,10 @@ it for advertising or profiling, and stores none of it in iCloud or anywhere els
   <tr><td>Contacts (<code>NSContactsUsageDescription</code>)</td>
       <td>Only when you say "send this to Anna": the name is looked up on the phone. Contacts are not kept
       or sent.</td></tr>
+  <tr><td>Calendars (<code>NSCalendarsUsageDescription</code>, <code>NSCalendarsFullAccessUsageDescription</code>)</td>
+      <td>Only when you turn on <strong>Show today's calendar events</strong> on the Itinerary page. The events are read
+      each time, not kept and not sent; the app adds and changes nothing. iOS calls the permission "full access"
+      because it has no other that reads.</td></tr>
   <tr><td>Photos, add only (<code>NSPhotoLibraryAddUsageDescription</code>)</td>
       <td>To save the Phone camera's photos, and what you export from Saved items, to your library.</td></tr>
   <tr><td>Health (<code>NSHealthShareUsageDescription</code>)</td>
